@@ -7,7 +7,7 @@
                         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
  <url>
   <loc>https://www.python-vigo.es/</loc>
-  <lastmod>2026-02-17T00:48:00Z</lastmod>
+  <lastmod>2026-12-16T20:47:00Z</lastmod>
  </url>
  <url>
   <loc>https://www.python-vigo.es/2015/</loc>
@@ -59,7 +59,7 @@
  </url>
  <url>
   <loc>https://www.python-vigo.es/archive.html</loc>
-  <lastmod>2026-11-17T18:35:00Z</lastmod>
+  <lastmod>2026-12-16T20:47:00Z</lastmod>
  </url>
  <url>
   <loc>https://www.python-vigo.es/authors/</loc>
@@ -79,7 +79,7 @@
  </url>
  <url>
   <loc>https://www.python-vigo.es/categories/</loc>
-  <lastmod>2026-10-12T14:26:00Z</lastmod>
+  <lastmod>2026-12-16T20:47:00Z</lastmod>
  </url>
  <url>
   <loc>https://www.python-vigo.es/categories/aprendizaje/</loc>
@@ -226,6 +226,10 @@
   <lastmod>2025-10-13T19:44:00Z</lastmod>
  </url>
  <url>
+  <loc>https://www.python-vigo.es/categories/render-engine/</loc>
+  <lastmod>2026-12-16T20:47:00Z</lastmod>
+ </url>
+ <url>
   <loc>https://www.python-vigo.es/categories/retrospectiva/</loc>
   <lastmod>2024-11-14T00:03:00Z</lastmod>
  </url>
@@ -258,12 +262,20 @@
   <lastmod>2024-11-14T00:03:00Z</lastmod>
  </url>
  <url>
+  <loc>https://www.python-vigo.es/categories/web/</loc>
+  <lastmod>2026-12-16T20:47:00Z</lastmod>
+ </url>
+ <url>
   <loc>https://www.python-vigo.es/index-1.html</loc>
   <lastmod>2026-01-14T19:49:00Z</lastmod>
  </url>
  <url>
   <loc>https://www.python-vigo.es/index-10.html</loc>
-  <lastmod>2026-11-17T18:35:00Z</lastmod>
+  <lastmod>2026-12-16T20:47:00Z</lastmod>
+ </url>
+ <url>
+  <loc>https://www.python-vigo.es/index-11.html</loc>
+  <lastmod>2026-12-16T20:47:00Z</lastmod>
  </url>
  <url>
   <loc>https://www.python-vigo.es/index-2.html</loc>
@@ -580,6 +592,10 @@
  <url>
   <loc>https://www.python-vigo.es/posts/reunion-diciembre-2025/</loc>
   <lastmod>2025-12-14T20:13:00Z</lastmod>
+ </url>
+ <url>
+  <loc>https://www.python-vigo.es/posts/reunion-diciembre-2026/</loc>
+  <lastmod>2026-12-16T20:47:00Z</lastmod>
  </url>
  <url>
   <loc>https://www.python-vigo.es/posts/reunion-enero-2023/</loc>

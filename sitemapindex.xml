@@ -15,7 +15,7 @@
  </sitemap>
  <sitemap>
   <loc>https://www.python-vigo.es/authors/python-vigo.xml</loc>
-  <lastmod>2026-11-17T18:35:00Z</lastmod>
+  <lastmod>2026-12-16T20:47:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>https://www.python-vigo.es/categories/aprendizaje.xml</loc>
@@ -27,7 +27,7 @@
  </sitemap>
  <sitemap>
   <loc>https://www.python-vigo.es/categories/comunidad.xml</loc>
-  <lastmod>2026-11-17T18:35:00Z</lastmod>
+  <lastmod>2026-12-16T20:47:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>https://www.python-vigo.es/categories/data-science.xml</loc>
@@ -103,7 +103,7 @@
  </sitemap>
  <sitemap>
   <loc>https://www.python-vigo.es/categories/open-source.xml</loc>
-  <lastmod>2026-11-17T18:35:00Z</lastmod>
+  <lastmod>2026-12-16T20:47:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>https://www.python-vigo.es/categories/open-space.xml</loc>
@@ -139,7 +139,7 @@
  </sitemap>
  <sitemap>
   <loc>https://www.python-vigo.es/categories/python.xml</loc>
-  <lastmod>2026-11-17T18:35:00Z</lastmod>
+  <lastmod>2026-12-16T20:47:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>https://www.python-vigo.es/categories/python314.xml</loc>
@@ -160,6 +160,10 @@
  <sitemap>
   <loc>https://www.python-vigo.es/categories/release.xml</loc>
   <lastmod>2025-10-14T08:44:00Z</lastmod>
+ </sitemap>
+ <sitemap>
+  <loc>https://www.python-vigo.es/categories/render-engine.xml</loc>
+  <lastmod>2026-12-16T20:47:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>https://www.python-vigo.es/categories/retrospectiva.xml</loc>
@@ -191,14 +195,18 @@
  </sitemap>
  <sitemap>
   <loc>https://www.python-vigo.es/categories/vigo.xml</loc>
-  <lastmod>2026-11-17T18:35:00Z</lastmod>
+  <lastmod>2026-12-16T20:47:00Z</lastmod>
+ </sitemap>
+ <sitemap>
+  <loc>https://www.python-vigo.es/categories/web.xml</loc>
+  <lastmod>2026-12-16T20:47:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>https://www.python-vigo.es/rss.xml</loc>
-  <lastmod>2026-11-17T18:35:00Z</lastmod>
+  <lastmod>2026-12-16T20:47:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>https://www.python-vigo.es/sitemap.xml</loc>
-  <lastmod>2026-11-17T18:35:00Z</lastmod>
+  <lastmod>2026-12-16T20:47:00Z</lastmod>
  </sitemap>
 </sitemapindex>
